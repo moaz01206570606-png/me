@@ -1,5 +1,6 @@
 package app.madify;
 import android.app.*;import android.content.*;import android.graphics.Bitmap;import android.net.Uri;import android.os.*;
+import android.speech.tts.TextToSpeech;
 import android.view.*;import android.view.inputmethod.*;import android.webkit.*;import android.widget.*;
 import android.graphics.drawable.GradientDrawable;import java.io.*;import java.util.*;import org.json.*;
 
@@ -276,7 +277,7 @@ final HashMap<String,String> toHttp=new HashMap<String,String>();final HashSet<S
         if(Build.VERSION.SDK_INT<29&&checkSelfPermission("android.permission.WRITE_EXTERNAL_STORAGE")!=0){requestPermissions(new String[]{"android.permission.WRITE_EXTERNAL_STORAGE"},2);toast("اسمح بالتخزين ثم حاول تاني");return;}
         final String t=web.getTitle();final String name=(t==null||t.length()==0?"page":t).replaceAll("[\\\\/:*?\"<>|\\t\\n]","_")+".mht";
         try{final File tmp=new File(getExternalFilesDir(null),System.currentTimeMillis()+".mht");
-            web.saveWebArchive(tmp.getAbsolutePath(),new ValueCallback<String>(){public void onReceiveValue(String p){try{
+            web.saveWebArchive(tmp.getAbsolutePath(),false,new ValueCallback<String>(){public void onReceiveValue(String p){try{
                 if(Build.VERSION.SDK_INT>=29){android.content.ContentValues c=new android.content.ContentValues();c.put("_display_name",name);c.put("mime_type","multipart/related");
                     android.net.Uri o=getContentResolver().insert(android.net.Uri.parse("content://media/external/downloads"),c);
                     java.io.OutputStream os=getContentResolver().openOutputStream(o);copy(tmp,os);os.close();tmp.delete();}
@@ -317,7 +318,5 @@ final HashMap<String,String> toHttp=new HashMap<String,String>();final HashSet<S
     protected void onActivityResult(int q,int res,Intent d){
         if(res==-1&&d!=null&&q>2)file(q,d.getData());
         if(q==1&&picker!=null){picker.onReceiveValue(WebChromeClient.FileChooserParams.parseResult(res,d));picker=null;}}
-    void exitFull(){if(full==null)return;((ViewGroup)full.getParent()).removeView(full);full=null;getWindow().getDecorView().setSystemUiVisibility(0);fullCb.onCustomViewHidden();}
-    public void onBackPressed(){
-        if(full!=null)exitFull();else if(web.canGoBack())web.goBack();else if(tabs.size()>1)closeTab();else super.onBackPressed();}
+    void exitFull(){if(full==null)return;((ViewGroup)full.getParent()).removeView(full);full=null;if(fullCb!=null){fullCb.onCustomViewHidden();fullCb=null;}getWindow().getDecorView().setSystemUiVisibility(0);}
 }

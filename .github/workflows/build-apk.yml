@@ -19,7 +19,7 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v4
         with:
-          packages: 'platform-tools'
+          packages: 'platform-tools platforms;android-34 build-tools;34.0.0'
 
       - name: Restore keystore (if provided)
         env:
@@ -29,14 +29,13 @@ jobs:
             echo "$KEYSTORE_BASE64" | base64 -d > madify.keystore
           fi
 
-      - name: Accept licenses & Build APK
+      - name: Build APK
         env:
           ANDROID_HOME: ${{ env.ANDROID_SDK_ROOT }}
           STORE_PASS: ${{ secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
           KEY_PASS: ${{ secrets.KEY_PASSWORD }}
         run: |
-          yes | sdkmanager --licenses > /dev/null || true
           sed -i 's/\r$//' build.sh
           chmod +x build.sh
           ./build.sh
@@ -46,4 +45,4 @@ jobs:
         if: always()
         with:
           name: madify-apk
-          path: '**/*.apk'
+          path: 'out/Madify.apk'

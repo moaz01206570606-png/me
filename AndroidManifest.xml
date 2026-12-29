@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="app.madify" android:versionCode="9" android:versionName="2.5">
+<uses-sdk android:minSdkVersion="23" android:targetSdkVersion="33"/>
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="28"/>
+<application android:label="Madify" android:icon="@drawable/icon" android:usesCleartextTraffic="true" android:supportsRtl="true">
+<activity android:name=".Pro" android:exported="true" android:launchMode="singleTask" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode" android:theme="@android:style/Theme.Material.NoActionBar">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+<intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="http"/><data android:scheme="https"/></intent-filter>
+</activity>
+<activity android:name=".Priv" android:process=":private" android:taskAffinity="app.madify.private" android:excludeFromRecents="false" android:windowSoftInputMode="adjustResize" android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|uiMode" android:theme="@android:style/Theme.Material.NoActionBar"/><activity android:name=".Restart" android:process=":restart"/>
+<service android:name=".Dns" android:permission="android.permission.BIND_VPN_SERVICE" android:exported="false"><intent-filter><action android:name="android.net.VpnService"/></intent-filter></service></application></manifest>

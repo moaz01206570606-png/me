@@ -1,0 +1,67 @@
+تبويب خفي|Private tab|Onglet privé|Pestaña privada|Privater Tab|Gizli sekme|Aba privada|Приватная вкладка|无痕标签页|Tab privat|Thẻ riêng tư
+إنهاء التصفح الخاص|End private browsing|Quitter la navigation privée|Cerrar navegación privada|Privates Surfen beenden|Gizli gezinmeyi bitir|Encerrar navegação privada|Закрыть приватный режим|结束无痕浏览|Akhiri mode privat|Thoát chế độ riêng tư
+إيقاف حجب الإعلانات|Turn off ad blocker|Désactiver le bloqueur|Desactivar bloqueador|Werbeblocker aus|Reklam engellemeyi kapat|Desativar bloqueador|Выключить блокировку рекламы|关闭广告拦截|Matikan pemblokir iklan|Tắt chặn quảng cáo
+تشغيل حجب الإعلانات|Turn on ad blocker|Activer le bloqueur|Activar bloqueador|Werbeblocker an|Reklam engellemeyi aç|Ativar bloqueador|Включить блокировку рекламы|开启广告拦截|Aktifkan pemblokir iklan|Bật chặn quảng cáo
+تبويب جديد|New tab|Nouvel onglet|Nueva pestaña|Neuer Tab|Yeni sekme|Nova aba|Новая вкладка|新标签页|Tab baru|Thẻ mới
+تحديث|Reload|Actualiser|Recargar|Neu laden|Yenile|Recarregar|Обновить|刷新|Muat ulang|Tải lại
+إضافة للمفضلة|Add bookmark|Ajouter aux favoris|Añadir marcador|Lesezeichen setzen|Yer imi ekle|Adicionar favorito|Добавить в закладки|添加书签|Tambah markah|Thêm dấu trang
+المفضلة|Bookmarks|Favoris|Marcadores|Lesezeichen|Yer imleri|Favoritos|Закладки|书签|Markah|Dấu trang
+السجل|History|Historique|Historial|Verlauf|Geçmiş|Histórico|История|历史记录|Riwayat|Lịch sử
+التنزيلات|Downloads|Téléchargements|Descargas|Downloads|İndirilenler|Downloads|Загрузки|下载|Unduhan|Tải xuống
+ترجمة الصفحة|Translate page|Traduire la page|Traducir página|Seite übersetzen|Sayfayı çevir|Traduzir página|Перевести страницу|翻译网页|Terjemahkan halaman|Dịch trang
+بحث في الصفحة|Find in page|Rechercher dans la page|Buscar en la página|Auf der Seite suchen|Sayfada bul|Localizar na página|Найти на странице|页内查找|Cari di halaman|Tìm trong trang
+مشاركة|Share|Partager|Compartir|Teilen|Paylaş|Compartilhar|Поделиться|分享|Bagikan|Chia sẻ
+وضع سطح المكتب|Desktop site|Version ordinateur|Sitio de escritorio|Desktop-Ansicht|Masaüstü sitesi|Site para computador|Версия для ПК|桌面版网站|Situs desktop|Trang cho máy tính
+الثيمات|Themes|Thèmes|Temas|Designs|Temalar|Temas|Темы|主题|Tema|Chủ đề
+DNS مشفر (إعدادات الهاتف)|Phone DNS settings|DNS du téléphone|DNS del teléfono|Telefon-DNS|Telefon DNS ayarları|DNS do telefone|DNS телефона|手机 DNS 设置|DNS ponsel|DNS điện thoại
+مسح بيانات التصفح|Clear browsing data|Effacer les données|Borrar datos|Browserdaten löschen|Tarama verilerini temizle|Limpar dados|Очистить данные|清除浏览数据|Hapus data|Xóa dữ liệu
+إعدادات متقدمة|Advanced settings|Paramètres avancés|Ajustes avanzados|Erweiterte Einstellungen|Gelişmiş ayarlar|Configurações avançadas|Расширенные настройки|高级设置|Setelan lanjutan|Cài đặt nâng cao
+المزيد|More|Plus|Más|Mehr|Daha fazla|Mais|Ещё|更多|Lainnya|Thêm
+علامات التبويب|Tabs|Onglets|Pestañas|Tabs|Sekmeler|Abas|Вкладки|标签页|Tab|Các thẻ
+إغلاق الحالي|Close current tab|Fermer l’onglet|Cerrar actual|Tab schließen|Sekmeyi kapat|Fechar aba|Закрыть вкладку|关闭当前页|Tutup tab ini|Đóng thẻ này
+تنويم باقي التبويبات|Sleep other tabs|Mettre en veille les autres|Suspender las demás|Andere Tabs pausieren|Diğerlerini uyut|Suspender outras|Усыпить остальные|休眠其他标签页|Tidurkan tab lain|Ngủ các thẻ khác
+تثبيت / إلغاء التثبيت|Pin / unpin|Épingler / détacher|Fijar / soltar|Anheften / lösen|Sabitle / kaldır|Fixar / soltar|Закрепить / открепить|固定 / 取消固定|Sematkan / lepas|Ghim / bỏ ghim
+نقل لمجموعة|Move to group|Déplacer vers un groupe|Mover a grupo|In Gruppe verschieben|Gruba taşı|Mover para grupo|В группу|移至分组|Pindah ke grup|Chuyển vào nhóm
+بدون مجموعة|No group|Aucun groupe|Sin grupo|Keine Gruppe|Grupsuz|Sem grupo|Без группы|无分组|Tanpa grup|Không nhóm
+مجموعة جديدة|New group|Nouveau groupe|Nuevo grupo|Neue Gruppe|Yeni grup|Novo grupo|Новая группа|新分组|Grup baru|Nhóm mới
+الإضافات (سكربتات)|Userscripts|Scripts utilisateur|Scripts de usuario|Userskripte|Kullanıcı betikleri|Scripts de usuário|Скрипты|用户脚本|Skrip pengguna|Tập lệnh
+إضافة سكربت من ملف|Add script from file|Ajouter un script|Añadir script|Skript hinzufügen|Betik ekle|Adicionar script|Добавить скрипт|从文件添加脚本|Tambah skrip|Thêm tập lệnh
+تنزيل الفيديو|Download video|Télécharger la vidéo|Descargar vídeo|Video herunterladen|Videoyu indir|Baixar vídeo|Скачать видео|下载视频|Unduh video|Tải video
+البروفايلات|Profiles|Profils|Perfiles|Profile|Profiller|Perfis|Профили|用户配置|Profil|Hồ sơ
+بروفايل|Profile|Profil|Perfil|Profil|Profil|Perfil|Профиль|配置|Profil|Hồ sơ
+نسخ احتياطي (احفظه في Drive)|Back up (save to Drive)|Sauvegarder (Drive)|Copia de seguridad (Drive)|Sichern (Drive)|Yedekle (Drive)|Backup (Drive)|Резервная копия (Drive)|备份（存到 Drive）|Cadangkan (Drive)|Sao lưu (Drive)
+استرجاع نسخة|Restore backup|Restaurer|Restaurar copia|Wiederherstellen|Yedeği geri yükle|Restaurar backup|Восстановить копию|恢复备份|Pulihkan cadangan|Khôi phục
+DNS المدمج|Built-in DNS|DNS intégré|DNS integrado|Integriertes DNS|Yerleşik DNS|DNS integrado|Встроенный DNS|内置 DNS|DNS bawaan|DNS tích hợp
+إيقاف|Off|Désactivé|Desactivado|Aus|Kapalı|Desligado|Выкл.|关闭|Mati|Tắt
+اللغة|Language|Langue|Idioma|Sprache|Dil|Idioma|Язык|语言|Bahasa|Ngôn ngữ
+محرك البحث|Search engine|Moteur de recherche|Buscador|Suchmaschine|Arama motoru|Buscador|Поисковик|搜索引擎|Mesin pencari|Công cụ tìm kiếm
+تكبير الخط لهذا الموقع|Text size for this site|Taille du texte (ce site)|Tamaño de texto del sitio|Textgröße dieser Seite|Bu site için yazı boyutu|Tamanho do texto do site|Размер текста сайта|本站字体大小|Ukuran teks situs ini|Cỡ chữ cho trang này
+حجم الخط|Text size|Taille du texte|Tamaño de texto|Textgröße|Yazı boyutu|Tamanho do texto|Размер текста|字体大小|Ukuran teks|Cỡ chữ
+تعتيم المواقع|Darken websites|Assombrir les sites|Oscurecer sitios|Seiten abdunkeln|Siteleri karart|Escurecer sites|Затемнять сайты|网页变暗|Gelapkan situs|Làm tối trang web
+إيقاف تعتيم المواقع|Stop darkening websites|Ne plus assombrir|No oscurecer sitios|Abdunkeln aus|Karartmayı kapat|Não escurecer sites|Не затемнять сайты|关闭网页变暗|Jangan gelapkan situs|Tắt làm tối trang
+عدم تنويم هذا الموقع|Never sleep this site|Ne jamais mettre en veille|No suspender este sitio|Seite nie pausieren|Bu siteyi uyutma|Nunca suspender este site|Не усыплять сайт|不休眠本站|Jangan tidurkan situs ini|Không ngủ trang này
+السماح بتنويم هذا الموقع|Allow this site to sleep|Autoriser la veille|Permitir suspensión|Pausieren erlauben|Uyutmaya izin ver|Permitir suspensão|Разрешить усыплять|允许休眠本站|Izinkan tidur|Cho phép ngủ
+حد التبويبات الصاحية|Awake tab limit|Limite d’onglets actifs|Límite de pestañas activas|Limit aktiver Tabs|Açık sekme sınırı|Limite de abas ativas|Лимит активных вкладок|活动标签页上限|Batas tab aktif|Giới hạn thẻ thức
+خلفية من صورك|Wallpaper from photos|Fond d’écran|Fondo desde tus fotos|Eigenes Hintergrundbild|Fotoğraftan duvar kâğıdı|Papel de parede|Свои обои|自定义壁纸|Wallpaper dari foto|Hình nền từ ảnh
+إزالة الخلفية|Remove wallpaper|Retirer le fond|Quitar fondo|Hintergrund entfernen|Duvar kâğıdını kaldır|Remover papel de parede|Убрать обои|移除壁纸|Hapus wallpaper|Xóa hình nền
+تصدير المفضلة|Export bookmarks|Exporter les favoris|Exportar marcadores|Lesezeichen exportieren|Yer imlerini dışa aktar|Exportar favoritos|Экспорт закладок|导出书签|Ekspor markah|Xuất dấu trang
+استيراد المفضلة|Import bookmarks|Importer les favoris|Importar marcadores|Lesezeichen importieren|Yer imlerini içe aktar|Importar favoritos|Импорт закладок|导入书签|Impor markah|Nhập dấu trang
+ابحث أو اكتب عنوان|Search or type address|Rechercher ou saisir une adresse|Busca o escribe una dirección|Suchen oder Adresse eingeben|Ara veya adres yaz|Pesquise ou digite o endereço|Поиск или адрес|搜索或输入网址|Cari atau ketik alamat|Tìm hoặc nhập địa chỉ
+ابحث في الويب|Search the web|Rechercher sur le Web|Buscar en la web|Im Web suchen|Web’de ara|Pesquisar na web|Поиск в интернете|搜索网页|Cari di web|Tìm trên web
+تم المسح|Cleared|Effacé|Borrado|Gelöscht|Temizlendi|Limpo|Очищено|已清除|Sudah dihapus|Đã xóa
+بدأ تنزيل|Downloading|Téléchargement :|Descargando|Lädt herunter:|İndiriliyor:|Baixando|Загружается|开始下载|Mengunduh|Đang tải
+فشل التنزيل|Download failed|Échec du téléchargement|Error de descarga|Download fehlgeschlagen|İndirme başarısız|Falha no download|Ошибка загрузки|下载失败|Unduhan gagal|Tải thất bại
+كلمات المرور|Passwords|Mots de passe|Contraseñas|Passwörter|Şifreler|Senhas|Пароли|密码|Kata sandi|Mật khẩu
+استماع للصفحة|Listen to page|Écouter la page|Escuchar la página|Seite vorlesen|Sayfayı dinle|Ouvir a página|Прослушать страницу|朗读网页|Dengarkan halaman|Nghe trang
+حفظ الصفحة|Save page|Enregistrer la page|Guardar página|Seite speichern|Sayfayı kaydet|Salvar página|Сохранить страницу|保存网页|Simpan halaman|Lưu trang
+منع كوكيز الطرف الثالث|Block third-party cookies|Bloquer les cookies tiers|Bloquear cookies de terceros|Drittanbieter-Cookies blockieren|Üçüncü taraf çerezleri engelle|Bloquear cookies de terceiros|Блокировать сторонние cookie|拦截第三方 Cookie|Blokir cookie pihak ketiga|Chặn cookie bên thứ ba
+فرض HTTPS|HTTPS-first|HTTPS en premier|HTTPS primero|HTTPS zuerst|Önce HTTPS|HTTPS primeiro|Приоритет HTTPS|强制 HTTPS|HTTPS dahulu|Ưu tiên HTTPS
+إزالة تتبع الروابط|Remove link tracking|Retirer le suivi des liens|Quitar rastreo de enlaces|Link-Tracking entfernen|Bağlantı takibini kaldır|Remover rastreio de links|Убрать отслеживание ссылок|移除链接跟踪|Hapus pelacakan tautan|Xóa theo dõi liên kết
+توفير البيانات (بدون صور)|Data saver (no images)|Économie de données (sans images)|Ahorro de datos (sin imágenes)|Datensparmodus (ohne Bilder)|Veri tasarrufu (görselsiz)|Economia de dados (sem imagens)|Экономия трафика (без картинок)|省流量（无图片）|Hemat data (tanpa gambar)|Tiết kiệm dữ liệu (không ảnh)
+اوقف الصوت|Stop reading|Arrêter la lecture|Detener lectura|Vorlesen stoppen|Okumayı durdur|Parar leitura|Остановить чтение|停止朗读|Hentikan pembacaan|Dừng đọc
+افتح صفحة أول|Open a page first|Ouvrez d'abord une page|Abre una página primero|Zuerst eine Seite öffnen|Önce bir sayfa aç|Abra uma página primeiro|Сначала откройте страницу|先打开一个网页|Buka halaman dulu|Mở một trang trước
+مفيش نص للقراءة|No text to read|Aucun texte à lire|No hay texto que leer|Kein Text zum Vorlesen|Okunacak metin yok|Sem texto para ler|Нет текста для чтения|没有可朗读的文本|Tidak ada teks untuk dibaca|Không có văn bản để đọc
+بدأ الاستماع|Reading started|Lecture commencée|Lectura iniciada|Vorlesen gestartet|Okuma başladı|Leitura iniciada|Чтение начато|开始朗读|Mulai membaca|Bắt đầu đọc
+اتحفظت في التنزيلات|Saved to Downloads|Enregistré dans Téléchargements|Guardado en Descargas|In Downloads gespeichert|İndirilenlere kaydedildi|Salvo em Downloads|Сохранено в «Загрузки»|已保存到下载|Tersimpan di Unduhan|Đã lưu vào Tải xuống
+فشل الحفظ|Save failed|Échec de l'enregistrement|Error al guardar|Speichern fehlgeschlagen|Kaydedilemedi|Falha ao salvar|Не удалось сохранить|保存失败|Gagal disimpan|Lưu thất bại
+اسمح بالتخزين ثم حاول تاني|Allow storage, then try again|Autorisez le stockage puis réessayez|Permite el almacenamiento e inténtalo de nuevo|Speicher erlauben und erneut versuchen|Depolamaya izin ver ve tekrar dene|Permita o armazenamento e tente novamente|Разрешите доступ к памяти и повторите|请允许存储后重试|Izinkan penyimpanan lalu coba lagi|Cho phép bộ nhớ rồi thử lại
